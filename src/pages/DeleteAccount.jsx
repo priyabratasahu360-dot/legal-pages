@@ -5,7 +5,7 @@ export default function DeleteAccount() {
       <p>
         To delete your account and data (messages, photos, email), contact us:
       </p>
-      <p>Email: your@email.com</p>
+      <p>Email: priyabratasahu2005@email.com</p>
     </div>
   );
 }

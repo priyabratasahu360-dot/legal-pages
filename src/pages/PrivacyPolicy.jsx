@@ -33,7 +33,7 @@ export default function PrivacyPolicy() {
       <p>You can request data deletion anytime.</p>
 
       <h2>7. Contact</h2>
-      <p>Email: your@email.com</p>
+      <p>Email: priyabratasahu2005@email.com</p>
     </div>
   );
 }
