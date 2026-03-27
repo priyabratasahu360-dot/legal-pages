@@ -8,6 +8,7 @@ export default function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<PrivacyPolicy />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy/>} />  
         <Route path="/terms" element={<Terms />} />
         <Route path="/delete-account" element={<DeleteAccount />} />
       </Routes>
